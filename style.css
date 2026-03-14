@@ -1,0 +1,80 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFFFE3; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.formulario {
+  
+    background-color: #CBCBCB; 
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    text-align: center;
+}
+
+h1 {
+  
+    color: #4A4A4A; 
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.username, .contraseña {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+  
+    color: #4A4A4A; 
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+  
+    border-radius: 6px;
+    box-sizing: border-box; 
+  
+}
+
+input:focus {
+    outline: none;
+  
+    box-shadow: 0 0 5px rgba(109, 129, 150, 0.3);
+}
+
+#btnIngresar {
+    width: 100%;
+    padding: 12px;
+  
+    background-color: #6D8196; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 15px;
+    transition: all 0.3s ease;
+}
+
+#btnIngresar:hover {
+  
+    background-color: #4A4A4A; 
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+#btnIngresar:active {
+    transform: translateY(0);
+}

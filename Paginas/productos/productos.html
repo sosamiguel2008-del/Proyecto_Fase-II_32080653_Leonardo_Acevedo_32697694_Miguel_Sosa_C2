@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Productos</title>
+    <link rel="stylesheet" href="productos.css">
+</head>
+<body>
+    <body>
+    <div class="titulo">
+        <h1>Lista de Productos del Cafetín Central</h1>
+    </div>
+
+    <div class="contenedor-productos">
+        
+        <div class="producto-card">
+            <h2>Hamburguesa-2.00$</h2>
+            <img src="Imagenes/Hamburguesa.jpg" width="150">
+            <h4>Contador: <span id="contador-hamburguesa">0</span></h4>
+            <button id="aumentar-hamburguesa">+</button>
+            <button id="disminuir-hamburguesa">-</button>
+        </div>
+
+        <div class="producto-card">
+            <h2>Empanadas-1.00$</h2>
+            <img src="Imagenes/Empanadas.jpg" width="150">
+            <h4>Contador: <span id="contador-empanadas">0</span></h4>
+            <button id="aumentar-empanadas">+</button>
+            <button id="disminuir-empanadas">-</button>
+        </div>
+
+        <div class="producto-card">
+            <h2>Tequeños-2.00$</h2>
+            <img src="Imagenes/Tequeños de Queso.jpg" width="150">
+            <h4>Contador: <span id="contador-tequenos">0</span></h4>
+            <button id="aumentar-tequenos">+</button>
+            <button id="disminuir-tequenos">-</button>
+        </div>
+
+        <div class="producto-card">
+            <h2>Café-2.00$</h2>
+            <img src="Imagenes/Cafe.jpg" width="150">
+            <h4>Contador: <span id="contador-cafes">0</span></h4>
+            <button id="aumentar-cafes">+</button>
+            <button id="disminuir-cafes">-</button>
+        </div>
+
+        <div class="producto-card">
+            <h2>Coca-Cola-2.00$</h2>
+            <img src="Imagenes/Coca Cola.jpg" width="150">
+            <h4>Contador: <span id="contador-CC">0</span></h4>
+            <button id="aumentar-CC">+</button>
+            <button id="disminuir-CC">-</button>
+        </div>
+
+    </div> <hr> 
+    
+    <div id="vista-carrito">
+        <h2>Resumen del Carrito</h2>
+        <p>Total de productos: <span id="total-productos">0</span></p> 
+        <ul id="lista-carrito">
+            <li>Hamburguesas: <span id="resumen-hamburguesa">0</span></li>
+            <li>Empanadas: <span id="resumen-empanadas">0</span></li>
+            <li>Tequeños: <span id="resumen-tequenos">0</span></li>
+            <li>Cafés: <span id="resumen-cafes">0</span></li>
+            <li>Coca Cola: <span id="resumen-CC">0</span></li>
+        </ul>
+        <h3>Subtotal: $<span id="pago-subtotal">0.00</span></h3>
+    </div>
+
+    <div class="pago">
+        <button id="pagar-carrito">Pagar el carrito</button>
+    </div>
+
+    <hr> 
+    
+    <div id="seccion-historial">
+        <h2> Historial de Compras </h2>
+        <ul id="lista-historial"></ul>
+    </div>
+
+    <div class="lealtad">
+        <p><strong>Tienes 150 puntos acumulados</strong></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</body>
+</html>

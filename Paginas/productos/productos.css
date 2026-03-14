@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif; 
+    
+    background-color: #FFFFE3; 
+    margin: 0;
+    padding: 20px;
+    color: #4A4A4A; 
+}
+
+.titulo {
+    text-align: center;
+    color: #4A4A4A;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    gap: 20px; 
+    margin-bottom: 40px;
+}
+
+.producto-card {
+    
+    background: #CBCBCB; 
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.producto-card:hover {
+    transform: translateY(-5px);
+}
+
+.producto-card img {
+    border-radius: 8px;
+    width: 100%;
+    height: 150px;
+    object-fit: cover; 
+    background-color: white; 
+}
+
+   
+button {
+    padding: 10px 15px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: opacity 0.2s;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+button[id^="aumentar"] {
+    background-color: #27ae60; 
+    color: white;
+}
+
+button[id^="disminuir"] {
+    background-color: #e74c3c; 
+    color: white;
+}
+
+   
+#vista-carrito, #seccion-historial {
+    background: #CBCBCB; 
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+    border: 1px solid #A0A0A0;
+    color: #4A4A4A;
+}
+
+#pago-subtotal {
+    
+    color: #6D8196; 
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+#pagar-carrito {
+    
+    background-color: #6D8196; 
+    color: white;
+    width: 100%;
+    padding: 15px;
+    font-size: 1.2em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    box-shadow: 0 4px 6px rgba(109, 129, 150, 0.2);
+}
+
+#pagar-carrito:hover {
+    background-color: #4A4A4A; 
+}
+
+.lealtad {
+    
+    background-color: #f1c40f; 
+    color: #4A4A4A;
+    text-align: center;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 20px;
+    font-weight: bold;
+    border: 1px solid #d4ac0d;
+}
